@@ -1,3 +1,3 @@
 ## What is a stack?
-Ein Stack ist eine untergeordnete Verzeichniseinheit von Doors und fasst mehrere Cards zusammen. Stacks können sowohl selbst erstellt als auch von Quizlet (Lernplattform https://quizlet.com/) importiert werden.
+A stack is a subdirectory of Doors and holds multiple cards together. Stacks can be imported by yourself or by Quizlet (learning platform https://quizlet.com/).
 ![image](https://github.com/CoffeeCodeSwitzerland/Lernkartei_2017/blob/master/src/views/pictures/stack.PNG)
