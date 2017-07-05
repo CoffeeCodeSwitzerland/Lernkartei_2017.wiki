@@ -7,4 +7,4 @@ If more than one person make changes in the same file and at the same time Eclip
 
 ***
 You find more information about the meaning from the special git-symbols which eclipse are using at the following
-[Site](https://wiki.eclipse.org/EGit/User_Guide/State)
+[Page](https://wiki.eclipse.org/EGit/User_Guide/State)
