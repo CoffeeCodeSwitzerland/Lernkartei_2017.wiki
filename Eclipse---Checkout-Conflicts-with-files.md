@@ -8,5 +8,4 @@ If more than one person make changes in the same file and at the same time Eclip
 ***
 You find more information about the meaning from the special git-symbols which eclipse are using at the following
 [Page](https://wiki.eclipse.org/EGit/User_Guide/State)
->sdffff
-_This entry was created at the 05.07.2017 17:48_
+>_This entry was created at the 05.07.2017 17:48_
