@@ -1,0 +1,2 @@
+## What is a Card ?
+The term denotes an entry in the table card and represents a card with the corresponding information (terms, color, etc.)
