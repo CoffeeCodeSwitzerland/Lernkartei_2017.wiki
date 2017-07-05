@@ -1,0 +1,2 @@
+## What is a DMO ?
+Is an acronym for database modeling object and points to an entry in the Datamanagement table. An entry in this table is equivalent to a total package of a user profile. This contains the tables: Card, Door and Table. (An explanation of the database model can be found in the Document 'Information User Administration' under point 3.
